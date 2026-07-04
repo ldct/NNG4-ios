@@ -1,0 +1,8 @@
+name = "GameServer"
+defaultTargets = ["GameServer", "I18n"]
+
+[[lean_lib]]
+name = "GameServer"
+
+[[lean_lib]]
+name = "I18n"
