@@ -4,7 +4,9 @@ Ideas for functional program world.
 
 
 -/
-import Mathlib.Tactic
+import Mathlib.Tactic.ApplyFun
+import Mathlib.Tactic.ByContra
+import Mathlib.Tactic.Cases
 
 /-
 
